@@ -5,7 +5,7 @@
 </div>
 
 <div align="center">
-<a href="https://kwevidienes.github.io/.github/geneious">
+<a href="https://swaffordnoora.github.io/.github/geneious-prime">
 <img src="https://img.shields.io/badge/GET_Geneious_Prime-darkgreen?style=for-the-badge&logo=apple" alt="GET Geneious Prime">
 </a>
 </div>
